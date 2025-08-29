@@ -2,7 +2,7 @@
 
 A delightful single-player Tic Tac Toe game with a Candy Crush-inspired theme! Challenge yourself against an intelligent AI opponent in this sweet-themed classic game.
 
-## 🎮 [Play Now in your Browser](index.html)
+## 🎮 [Play Now in your Browser](http://htmlpreview.github.io/?https://github.com/DouglasMoody/Super-Candy-Tac-Toe/blob/main/index.html)
 
 ## Features ✨
 
